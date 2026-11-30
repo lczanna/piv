@@ -1,0 +1,21 @@
+product_category,product_subcategory,product_name,country,region,city,revenue,order_id,quantity,order_date,cost,discount_pct
+Electronics,Phones,iPhone 15,US,West,San Francisco,999.00,ORD-001,5,2024-01-15,650.00,0.00
+Electronics,Phones,iPhone 15,US,West,Los Angeles,999.00,ORD-002,3,2024-01-20,650.00,0.05
+Electronics,Phones,Galaxy S24,US,East,New York,899.00,ORD-003,4,2024-02-10,580.00,0.00
+Electronics,Laptops,MacBook Pro,US,West,San Francisco,2499.00,ORD-004,2,2024-02-15,1800.00,0.00
+Electronics,Laptops,ThinkPad X1,JP,Kanto,Tokyo,1599.00,ORD-005,3,2024-03-01,1100.00,0.10
+Electronics,Phones,Pixel 8,JP,Kanto,Tokyo,699.00,ORD-006,6,2024-03-15,450.00,0.00
+Clothing,Outerwear,Winter Jacket,US,East,Boston,249.00,ORD-007,10,2024-01-05,120.00,0.00
+Clothing,Outerwear,Rain Coat,JP,Kansai,Osaka,189.00,ORD-008,8,2024-02-20,90.00,0.15
+Clothing,Footwear,Running Shoes,US,West,Portland,159.00,ORD-009,15,2024-04-10,80.00,0.00
+Clothing,Footwear,Hiking Boots,JP,Kanto,Tokyo,219.00,ORD-010,7,2024-04-25,110.00,0.05
+Home,Kitchen,Coffee Maker,US,East,New York,89.00,ORD-011,20,2024-01-30,45.00,0.00
+Home,Kitchen,Rice Cooker,JP,Kansai,Osaka,149.00,ORD-012,12,2024-03-05,75.00,0.00
+Home,Furniture,Standing Desk,US,West,San Francisco,599.00,ORD-013,4,2024-05-10,350.00,0.10
+Home,Furniture,Office Chair,JP,Kanto,Tokyo,449.00,ORD-014,5,2024-05-20,250.00,0.00
+Electronics,Phones,iPhone 15,JP,Kanto,Tokyo,999.00,ORD-015,4,2024-06-01,650.00,0.00
+Electronics,Laptops,MacBook Pro,US,East,New York,2499.00,ORD-016,1,2024-07-15,1800.00,0.05
+Clothing,Outerwear,Summer Jacket,US,West,San Francisco,129.00,ORD-017,12,2024-07-01,60.00,0.00
+Home,Kitchen,Blender,JP,Kansai,Osaka,79.00,ORD-018,18,2024-08-10,40.00,0.00
+Electronics,Phones,Galaxy S24,US,West,Los Angeles,899.00,ORD-019,3,2024-09-05,580.00,0.10
+Clothing,Footwear,Winter Boots,JP,Kanto,Tokyo,279.00,ORD-020,6,2024-10-15,140.00,0.00

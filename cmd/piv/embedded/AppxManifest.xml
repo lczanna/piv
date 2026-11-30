@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Sparse package manifest that puts the Piv verb in the Windows 11 modern
+  right-click menu through an IExplorerCommand COM server (PivShellExt.dll,
+  source in shellext/pivshellext.c). The Clsid values below must match
+  CLSID_PivAnalyzeCommand in that DLL.
+
+  The package content (this manifest, the DLL, logos, piv.exe) lives in the
+  install directory, declared as the package's external location. The release
+  script packs this manifest into a signed sparse piv-shell.msix (patching
+  Publisher to the signing certificate's subject); piv install registers that
+  signed package first, then falls back to unsigned registration and finally
+  to loose Developer Mode registration. When no registration path is
+  available, piv falls back to the classic registry verb, which Windows 11
+  shows under "Show more options".
+-->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap10="http://schemas.microsoft.com/appx/manifest/uap/windows10/10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
+  xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4"
+  xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5"
+  IgnorableNamespaces="uap uap10 rescap com desktop4 desktop5">
+
+  <Identity Name="Piv.Shell" ProcessorArchitecture="x64" Publisher="CN=Piv" Version="0.1.0.0" />
+
+  <Properties>
+    <DisplayName>Piv</DisplayName>
+    <PublisherDisplayName>Piv</PublisherDisplayName>
+    <Logo>piv-150.png</Logo>
+    <uap10:AllowExternalContent>true</uap10:AllowExternalContent>
+  </Properties>
+
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.22000.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+
+  <Applications>
+    <Application Id="PivShell" Executable="piv.exe" uap10:RuntimeBehavior="packagedClassicApp" uap10:TrustLevel="mediumIL">
+      <uap:VisualElements AppListEntry="none" DisplayName="Piv" Description="Excel PivotTables on local files" BackgroundColor="transparent" Square150x150Logo="piv-150.png" Square44x44Logo="piv-44.png" />
+      <Extensions>
+        <com:Extension Category="windows.comServer">
+          <com:ComServer>
+            <com:SurrogateServer DisplayName="Piv shell extension">
+              <com:Class Id="7A4D7E96-2A19-4B6A-9C4F-7D7E14E5C201" Path="PivShellExt.dll" ThreadingModel="STA" />
+            </com:SurrogateServer>
+          </com:ComServer>
+        </com:Extension>
+        <desktop4:Extension Category="windows.fileExplorerContextMenus">
+          <desktop4:FileExplorerContextMenus>
+            <desktop5:ItemType Type=".csv">
+              <desktop5:Verb Id="PivAnalyzeCsv" Clsid="7A4D7E96-2A19-4B6A-9C4F-7D7E14E5C201" />
+            </desktop5:ItemType>
+            <desktop5:ItemType Type=".parquet">
+              <desktop5:Verb Id="PivAnalyzeParquet" Clsid="7A4D7E96-2A19-4B6A-9C4F-7D7E14E5C201" />
+            </desktop5:ItemType>
+            <desktop5:ItemType Type=".pq">
+              <desktop5:Verb Id="PivAnalyzePq" Clsid="7A4D7E96-2A19-4B6A-9C4F-7D7E14E5C201" />
+            </desktop5:ItemType>
+          </desktop4:FileExplorerContextMenus>
+        </desktop4:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+
+  <Capabilities>
+    <rescap:Capability Name="runFullTrust" />
+  </Capabilities>
+</Package>

@@ -1,0 +1,46 @@
+catalog: "my_analytics"
+
+cubes:
+  - name: "Sales"
+    source:
+      duckdb:
+        table: "sales_fact"
+    measures:
+      - name: "Revenue"
+        column: "revenue"
+        aggregation: "sum"
+        format_string: "#,##0.00"
+      - name: "Order Count"
+        column: "order_id"
+        aggregation: "distinctcount"
+      - name: "Quantity"
+        column: "quantity"
+        aggregation: "sum"
+    dimensions:
+      - name: "Product"
+        type: "regular"
+        hierarchy:
+          - name: "Category"
+            column: "product_category"
+          - name: "Subcategory"
+            column: "product_subcategory"
+          - name: "Product Name"
+            column: "product_name"
+      - name: "Geography"
+        type: "regular"
+        hierarchy:
+          - name: "Country"
+            column: "country"
+          - name: "Region"
+            column: "region"
+          - name: "City"
+            column: "city"
+      - name: "Time"
+        type: "time"
+        hierarchy:
+          - name: "Year"
+            column: "order_year"
+          - name: "Quarter"
+            column: "order_quarter"
+          - name: "Month"
+            column: "order_month"

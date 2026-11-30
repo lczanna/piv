@@ -1,0 +1,15 @@
+WORKBOOK_REPLAY {"build_ms":0,"eligible_time_fraction":0.7768196273973142,"groups":0,"held_ms":[45.1305,110.7459,35.1159,33.3863,12.189,17.0014,50.9645],"held_p50_ms":35.1159,"held_p95_ms":110.7459,"hits":0,"misses":0,"mode":"0","rows":2000000,"run_order":1,"total_ms":431}
+WORKBOOK_REPLAY {"build_ms":17,"eligible_time_fraction":0.4000415811345914,"groups":399,"held_ms":[9.0167,10.1996,2.7624,2.5653,8.9362,14.2119,35.9997],"held_p50_ms":9.0167,"held_p95_ms":35.9997,"hits":5,"misses":5,"mode":"1","rows":2000000,"run_order":2,"total_ms":223}
+--- PASS: TestWorkbookAggregateHeldOutReplay (1.08s)
+WORKBOOK_REPLAY {"build_ms":0,"eligible_time_fraction":0.7814571022490089,"groups":0,"held_ms":[45.0529,108.8567,35.5716,35.0077,12.3205,16.0665,50.1598],"held_p50_ms":35.5716,"held_p95_ms":108.8567,"hits":0,"misses":0,"mode":"0","rows":2000000,"run_order":1,"total_ms":425}
+WORKBOOK_REPLAY {"build_ms":19,"eligible_time_fraction":0.3722869804672464,"groups":399,"held_ms":[6.2765,10.8311,2.6738,2.1828,8.211,11.8427,39.0357],"held_p50_ms":8.211,"held_p95_ms":39.0357,"hits":5,"misses":5,"mode":"1","rows":2000000,"run_order":2,"total_ms":218}
+--- PASS: TestWorkbookAggregateHeldOutReplay (1.09s)
+WORKBOOK_REPLAY {"build_ms":0,"eligible_time_fraction":0.7838702511609706,"groups":0,"held_ms":[44.99,109.1703,34.5175,32.1332,9.9673,14.9966,48.6339],"held_p50_ms":34.5175,"held_p95_ms":109.1703,"hits":0,"misses":0,"mode":"0","rows":2000000,"run_order":1,"total_ms":421}
+WORKBOOK_REPLAY {"build_ms":18,"eligible_time_fraction":0.39424630828295615,"groups":399,"held_ms":[5.26,10.2519,2.9044,2.7175,15.7522,12.6993,43.9755],"held_p50_ms":10.2519,"held_p95_ms":43.9755,"hits":5,"misses":5,"mode":"1","rows":2000000,"run_order":2,"total_ms":227}
+--- PASS: TestWorkbookAggregateHeldOutReplay (1.10s)
+WORKBOOK_REPLAY {"build_ms":0,"eligible_time_fraction":0.795197190887188,"groups":0,"held_ms":[43.6066,112.8385,38.545,36.2811,12.9003,15.0014,47.8849],"held_p50_ms":38.545,"held_p95_ms":112.8385,"hits":0,"misses":0,"mode":"0","rows":2000000,"run_order":1,"total_ms":437}
+WORKBOOK_REPLAY {"build_ms":18,"eligible_time_fraction":0.3898370513932253,"groups":399,"held_ms":[8.7374,11.0531,2.8606,2.8126,8.9724,4.9615,48.937],"held_p50_ms":8.7374,"held_p95_ms":48.937,"hits":5,"misses":5,"mode":"1","rows":2000000,"run_order":2,"total_ms":225}
+--- PASS: TestWorkbookAggregateHeldOutReplay (1.11s)
+WORKBOOK_REPLAY {"build_ms":0,"eligible_time_fraction":0.7850145438934383,"groups":0,"held_ms":[49.3058,137.6219,48.3498,43.4663,14.5593,20.7148,59.6097],"held_p50_ms":48.3498,"held_p95_ms":137.6219,"hits":0,"misses":0,"mode":"0","rows":2000000,"run_order":1,"total_ms":501}
+WORKBOOK_REPLAY {"build_ms":25,"eligible_time_fraction":0.3644582576548666,"groups":399,"held_ms":[7.8564,12.3544,3.6905,3.3119,9.6082,18.1301,46.079],"held_p50_ms":9.6082,"held_p95_ms":46.079,"hits":5,"misses":5,"mode":"1","rows":2000000,"run_order":2,"total_ms":261}
+--- PASS: TestWorkbookAggregateHeldOutReplay (1.22s)

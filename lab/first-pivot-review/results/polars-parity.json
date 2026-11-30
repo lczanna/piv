@@ -1,0 +1,205 @@
+{
+  "polars": "2.2.0",
+  "cases": [
+    {
+      "case": "catalog-columns",
+      "origin": "captured",
+      "reference_rows": 8,
+      "polars_rows": 8,
+      "same_names": true,
+      "result": "difference",
+      "example": {
+        "row": 0,
+        "column": "data_type",
+        "duckdb": "VARCHAR",
+        "polars": "str"
+      }
+    },
+    {
+      "case": "file-source-stats",
+      "origin": "captured",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "difference",
+      "example": {
+        "row": 0,
+        "column": "__piv_approx_0",
+        "duckdb": "5788",
+        "polars": "5136"
+      },
+      "differing_columns": [
+        "__piv_approx_0",
+        "__piv_approx_1",
+        "__piv_approx_2",
+        "__piv_approx_3",
+        "__piv_approx_4",
+        "__piv_approx_5",
+        "__piv_approx_6",
+        "__piv_approx_7"
+      ]
+    },
+    {
+      "case": "count-ranked-bucket",
+      "origin": "captured",
+      "reference_rows": 5000,
+      "polars_rows": 5000,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "sum-ranked-CTE",
+      "origin": "captured",
+      "result": "error",
+      "detail": "sql parser error: Expected: (, found: MATERIALIZED at Line: 1, Column: 22"
+    },
+    {
+      "case": "count-ranked-nullable",
+      "origin": "captured",
+      "reference_rows": 212,
+      "polars_rows": 212,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "measure-type",
+      "origin": "captured",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "difference",
+      "example": {
+        "row": 0,
+        "column": "data_type",
+        "duckdb": "BIGINT",
+        "polars": "i64"
+      }
+    },
+    {
+      "case": "grand-count",
+      "origin": "captured",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "grand-sum",
+      "origin": "captured",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "staged-depth-count",
+      "origin": "captured",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "typed-null-sum",
+      "origin": "focused",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "nullable-distinct-and-sums",
+      "origin": "focused",
+      "reference_rows": 8,
+      "polars_rows": 8,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "grouping-sets",
+      "origin": "focused",
+      "reference_rows": 9,
+      "polars_rows": 9,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "grouping-null-versus-subtotal",
+      "origin": "focused",
+      "reference_rows": 3,
+      "polars_rows": 3,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "null-safe-join",
+      "origin": "focused",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "paired-topn-per-parent",
+      "origin": "focused",
+      "reference_rows": 56,
+      "polars_rows": 56,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "date-derived-columns",
+      "origin": "focused",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "varchar-null-order",
+      "origin": "focused",
+      "reference_rows": 3,
+      "polars_rows": 3,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "direct-parquet-read",
+      "origin": "focused",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "duckdb-csv-sniff",
+      "origin": "focused",
+      "result": "error",
+      "detail": "'read_csv_auto' is not a supported table function"
+    },
+    {
+      "case": "sum-precision",
+      "origin": "focused",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "case-folded-filter",
+      "origin": "focused",
+      "reference_rows": 1,
+      "polars_rows": 1,
+      "same_names": true,
+      "result": "equal"
+    },
+    {
+      "case": "sum-ranked-without-hint",
+      "origin": "adaptation",
+      "reference_rows": 12006,
+      "polars_rows": 12006,
+      "same_names": true,
+      "result": "equal"
+    }
+  ]
+}

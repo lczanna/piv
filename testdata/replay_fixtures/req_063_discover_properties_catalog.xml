@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+               xmlns:xmla="urn:schemas-microsoft-com:xml-analysis">
+  <soap:Header>
+    <xmla:Session soap:mustUnderstand="1" SessionId="ABC-123"/>
+  </soap:Header>
+  <soap:Body>
+    <xmla:Discover>
+      <xmla:RequestType>DISCOVER_PROPERTIES</xmla:RequestType>
+      <xmla:Restrictions>
+        <xmla:RestrictionList>
+          <PropertyName>Catalog</PropertyName>
+        </xmla:RestrictionList>
+      </xmla:Restrictions>
+      <xmla:Properties><xmla:PropertyList/></xmla:Properties>
+    </xmla:Discover>
+  </soap:Body>
+</soap:Envelope>

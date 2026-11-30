@@ -1,0 +1,112 @@
+[
+  {
+    "Name": "catalog-columns",
+    "Origin": "captured",
+    "SQL": "SELECT column_name, data_type FROM information_schema.columns WHERE table_name = 'sales' ORDER BY ordinal_position"
+  },
+  {
+    "Name": "file-source-stats",
+    "Origin": "captured",
+    "SQL": "SELECT COUNT(*) AS \"__piv_row_count\", COUNT(*) - COUNT(\"Bucket\") AS \"__piv_null_0\", MIN(\"Bucket\") AS \"__piv_min_0\", MAX(\"Bucket\") AS \"__piv_max_0\", approx_count_distinct(\"Bucket\") AS \"__piv_approx_0\", COUNT(*) - COUNT(\"Region\") AS \"__piv_null_1\", MIN(\"Region\") AS \"__piv_min_1\", MAX(\"Region\") AS \"__piv_max_1\", approx_count_distinct(\"Region\") AS \"__piv_approx_1\", COUNT(*) - COUNT(\"Amount\") AS \"__piv_null_2\", MIN(\"Amount\") AS \"__piv_min_2\", MAX(\"Amount\") AS \"__piv_max_2\", approx_count_distinct(\"Amount\") AS \"__piv_approx_2\", COUNT(*) - COUNT(\"Units\") AS \"__piv_null_3\", MIN(\"Units\") AS \"__piv_min_3\", MAX(\"Units\") AS \"__piv_max_3\", approx_count_distinct(\"Units\") AS \"__piv_approx_3\", COUNT(*) - COUNT(\"Margin\") AS \"__piv_null_4\", MIN(\"Margin\") AS \"__piv_min_4\", MAX(\"Margin\") AS \"__piv_max_4\", approx_count_distinct(\"Margin\") AS \"__piv_approx_4\", COUNT(*) - COUNT(\"Cost\") AS \"__piv_null_5\", MIN(\"Cost\") AS \"__piv_min_5\", MAX(\"Cost\") AS \"__piv_max_5\", approx_count_distinct(\"Cost\") AS \"__piv_approx_5\", COUNT(*) - COUNT(\"Fee\") AS \"__piv_null_6\", MIN(\"Fee\") AS \"__piv_min_6\", MAX(\"Fee\") AS \"__piv_max_6\", approx_count_distinct(\"Fee\") AS \"__piv_approx_6\", COUNT(*) - COUNT(\"Volume\") AS \"__piv_null_7\", MIN(\"Volume\") AS \"__piv_min_7\", MAX(\"Volume\") AS \"__piv_max_7\", approx_count_distinct(\"Volume\") AS \"__piv_approx_7\" FROM \"sales\""
+  },
+  {
+    "Name": "count-ranked-bucket",
+    "Origin": "captured",
+    "SQL": "SELECT member_value, row_count, \"__piv_sum_0\", \"__piv_sum_1\", \"__piv_sum_2\", \"__piv_sum_3\", \"__piv_sum_4\", \"__piv_sum_5\", COUNT(member_value) OVER () AS distinct_count FROM (SELECT \"Bucket\" AS member_value, COUNT(*) AS row_count, SUM(\"Amount\") AS \"__piv_sum_0\", SUM(\"Units\") AS \"__piv_sum_1\", SUM(\"Margin\") AS \"__piv_sum_2\", SUM(\"Cost\") AS \"__piv_sum_3\", SUM(\"Fee\") AS \"__piv_sum_4\", SUM(\"Volume\") AS \"__piv_sum_5\" FROM \"sales\" GROUP BY \"Bucket\") AS __piv_top_groups ORDER BY row_count DESC, member_value LIMIT 10000"
+  },
+  {
+    "Name": "sum-ranked-CTE",
+    "Origin": "captured",
+    "SQL": "WITH __piv_groups AS MATERIALIZED (SELECT \"Bucket\" AS member_value, COUNT(*) AS row_count, SUM(\"Amount\") AS \"__piv_sum_0\", SUM(\"Units\") AS \"__piv_sum_1\", SUM(\"Margin\") AS \"__piv_sum_2\", SUM(\"Cost\") AS \"__piv_sum_3\", SUM(\"Fee\") AS \"__piv_sum_4\", SUM(\"Volume\") AS \"__piv_sum_5\" FROM \"sales\" GROUP BY \"Bucket\") SELECT 0 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_0\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_0\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 1 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_1\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_1\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 2 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_2\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_2\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 3 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_3\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_3\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 4 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_4\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_4\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 5 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_5\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_5\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) ORDER BY __piv_rank_by, __piv_rn"
+  },
+  {
+    "Name": "count-ranked-nullable",
+    "Origin": "captured",
+    "SQL": "SELECT member_value, row_count, \"__piv_sum_0\", \"__piv_sum_1\", \"__piv_sum_2\", \"__piv_sum_3\", \"__piv_sum_4\", COUNT(member_value) OVER () AS distinct_count FROM (SELECT \"Amount\" AS member_value, COUNT(*) AS row_count, SUM(\"Units\") AS \"__piv_sum_0\", SUM(\"Margin\") AS \"__piv_sum_1\", SUM(\"Cost\") AS \"__piv_sum_2\", SUM(\"Fee\") AS \"__piv_sum_3\", SUM(\"Volume\") AS \"__piv_sum_4\" FROM \"sales\" GROUP BY \"Amount\") AS __piv_top_groups ORDER BY row_count DESC, member_value LIMIT 10000"
+  },
+  {
+    "Name": "measure-type",
+    "Origin": "captured",
+    "SQL": "SELECT data_type FROM information_schema.columns WHERE table_name = 'sales' AND column_name = 'Amount' LIMIT 1"
+  },
+  {
+    "Name": "grand-count",
+    "Origin": "captured",
+    "SQL": "SELECT COUNT(*) AS \"Row_Count\" FROM sales"
+  },
+  {
+    "Name": "grand-sum",
+    "Origin": "captured",
+    "SQL": "SELECT SUM(\"Amount\") AS \"Amount\" FROM sales"
+  },
+  {
+    "Name": "staged-depth-count",
+    "Origin": "captured",
+    "SQL": "SELECT COUNT(*) AS \"__piv_count\" FROM ( SELECT \"Bucket\" AS \"Sales_Bucket\" FROM sales GROUP BY \"Sales_Bucket\" ) AS __piv_depth_groups"
+  },
+  {
+    "Name": "typed-null-sum",
+    "SQL": "SELECT SUM(x) AS s, AVG(x) AS a, COUNT(x) AS n, COUNT(DISTINCT x) AS d FROM (VALUES (CAST(NULL AS INTEGER)), (NULL)) t(x)",
+    "Origin": "focused"
+  },
+  {
+    "Name": "nullable-distinct-and-sums",
+    "SQL": "SELECT \"Region\",SUM(\"Amount\") AS s,MIN(\"Amount\") AS lo,MAX(\"Amount\") AS hi,COUNT(DISTINCT \"Amount\") AS n FROM sales GROUP BY \"Region\" ORDER BY \"Region\"",
+    "Origin": "focused"
+  },
+  {
+    "Name": "grouping-sets",
+    "SQL": "SELECT \"Region\",GROUPING(\"Region\") AS g,COUNT(*) AS n,SUM(\"Amount\") AS s FROM sales GROUP BY GROUPING SETS ((),(\"Region\")) ORDER BY g,\"Region\"",
+    "Origin": "focused"
+  },
+  {
+    "Name": "grouping-null-versus-subtotal",
+    "SQL": "SELECT x,GROUPING(x) AS g,COUNT(*) AS n FROM (VALUES (CAST(NULL AS VARCHAR)),('x'),('x')) t(x) GROUP BY GROUPING SETS((),(x)) ORDER BY g,x NULLS FIRST",
+    "Origin": "focused"
+  },
+  {
+    "Name": "null-safe-join",
+    "SQL": "WITH a(x) AS (VALUES (1),(NULL)), b(x) AS (VALUES (1),(NULL)) SELECT COUNT(*) AS n FROM a JOIN b ON a.x IS NOT DISTINCT FROM b.x",
+    "Origin": "focused"
+  },
+  {
+    "Name": "paired-topn-per-parent",
+    "SQL": "WITH agg AS (SELECT \"Region\",\"Bucket\",SUM(\"Amount\") AS s FROM sales GROUP BY \"Region\",\"Bucket\"), ranked AS (SELECT *,ROW_NUMBER() OVER(PARTITION BY \"Region\" ORDER BY s DESC NULLS LAST,\"Bucket\") AS rk FROM agg) SELECT * FROM ranked WHERE rk<=7 ORDER BY \"Region\",rk",
+    "Origin": "focused"
+  },
+  {
+    "Name": "date-derived-columns",
+    "SQL": "SELECT EXTRACT(year FROM dt)::INTEGER AS y, EXTRACT(quarter FROM dt)::INTEGER AS q, strftime(dt,'%Y-%m') AS m FROM (SELECT CAST('2024-02-29' AS DATE) AS dt) d",
+    "Origin": "focused"
+  },
+  {
+    "Name": "varchar-null-order",
+    "SQL": "SELECT CAST(x AS VARCHAR) AS v FROM (VALUES (2),(NULL),(-4)) t(x) ORDER BY v NULLS FIRST",
+    "Origin": "focused"
+  },
+  {
+    "Name": "direct-parquet-read",
+    "SQL": "SELECT count(*) AS n FROM read_parquet('__PARQUET__')",
+    "Origin": "focused"
+  },
+  {
+    "Name": "duckdb-csv-sniff",
+    "SQL": "SELECT count(*) AS n FROM read_csv_auto('__CSV__', sample_size=204800)",
+    "Origin": "focused"
+  },
+  {
+    "Name": "sum-precision",
+    "SQL": "SELECT CAST(SUM(n) AS VARCHAR) AS s FROM (VALUES (CAST(9007199254740993 AS BIGINT)),(CAST(2 AS BIGINT))) t(n)",
+    "Origin": "focused"
+  },
+  {
+    "Name": "case-folded-filter",
+    "SQL": "SELECT COUNT(*) AS n FROM sales WHERE LOWER(CAST(\"Bucket\" AS VARCHAR)) LIKE 'a-0000%'",
+    "Origin": "focused"
+  },
+  {
+    "Origin": "adaptation",
+    "Name": "sum-ranked-without-hint",
+    "SQL": "WITH __piv_groups AS (SELECT \"Bucket\" AS member_value, COUNT(*) AS row_count, SUM(\"Amount\") AS \"__piv_sum_0\", SUM(\"Units\") AS \"__piv_sum_1\", SUM(\"Margin\") AS \"__piv_sum_2\", SUM(\"Cost\") AS \"__piv_sum_3\", SUM(\"Fee\") AS \"__piv_sum_4\", SUM(\"Volume\") AS \"__piv_sum_5\" FROM \"sales\" GROUP BY \"Bucket\") SELECT 0 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_0\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_0\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 1 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_1\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_1\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 2 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_2\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_2\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 3 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_3\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_3\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 4 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_4\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_4\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) UNION ALL SELECT 5 AS __piv_rank_by, ROW_NUMBER() OVER (ORDER BY \"__piv_sum_5\" DESC NULLS LAST, member_value NULLS FIRST) AS __piv_rn, * FROM (SELECT * FROM __piv_groups ORDER BY \"__piv_sum_5\" DESC NULLS LAST, member_value NULLS FIRST LIMIT 2001) ORDER BY __piv_rank_by, __piv_rn"
+  }
+]

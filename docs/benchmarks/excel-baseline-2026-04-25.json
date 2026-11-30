@@ -1,0 +1,207 @@
+{
+  "generated_at": "2026-04-25T12:56:59.283297+00:00",
+  "note": "Text XMLA baseline after transport cleanup; compressed SX+XPRESS binary_all path validated separately with medium and Chicago Excel COM probes on 2026-04-25.",
+  "datasets": [
+    {
+      "label": "sample_sales",
+      "source_json": "lab/excel_baseline_small.json",
+      "csv": "tests/fixtures/sample_sales.csv",
+      "cube": "Sample Sales",
+      "row_fields": [
+        "region",
+        "product_category"
+      ],
+      "passes": 3,
+      "requested_transport": {
+        "enable_response_sx": false,
+        "enable_response_xpress": false,
+        "protocol_format": "",
+        "transport_compression": ""
+      },
+      "observed_primary_response": {
+        "content_types": [
+          "text/xml"
+        ],
+        "transports": [
+          "text_xml"
+        ],
+        "response_bytes": {
+          "median": 21729.0,
+          "p95": 21729.0
+        }
+      },
+      "timings_ms": {
+        "excel_total": {
+          "median": 159.35960004571825,
+          "p95": 169.67935994034633
+        },
+        "excel_only": {
+          "median": 145.35960004571825,
+          "p95": 152.97935994034634
+        },
+        "server_http_total": {
+          "median": 17.0,
+          "p95": 17.0
+        },
+        "server_execute_total": {
+          "median": 8.0,
+          "p95": 9.8
+        },
+        "server_execute_sql": {
+          "median": 2.0,
+          "p95": 2.9
+        },
+        "server_execute_fetch": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "server_execute_render": {
+          "median": 6.0,
+          "p95": 6.8999999999999995
+        }
+      },
+      "server_working_set_bytes": {
+        "max": 43458560,
+        "median": 42790912.0
+      },
+      "execute_cache": {
+        "size": 0,
+        "hit_rate": 0.0
+      }
+    },
+    {
+      "label": "benchmark_public_medium",
+      "source_json": "lab/excel_baseline_medium.json",
+      "csv": "tests/fixtures/benchmark_public_medium.csv",
+      "cube": "Benchmark Public Medium",
+      "row_fields": [
+        "region",
+        "product"
+      ],
+      "passes": 3,
+      "requested_transport": {
+        "enable_response_sx": false,
+        "enable_response_xpress": false,
+        "protocol_format": "",
+        "transport_compression": ""
+      },
+      "observed_primary_response": {
+        "content_types": [
+          "text/xml"
+        ],
+        "transports": [
+          "text_xml"
+        ],
+        "response_bytes": {
+          "median": 896701.0,
+          "p95": 896701.0
+        }
+      },
+      "timings_ms": {
+        "excel_total": {
+          "median": 380.12999994680285,
+          "p95": 393.2617199840024
+        },
+        "excel_only": {
+          "median": 353.12999994680285,
+          "p95": 367.1617199840024
+        },
+        "server_http_total": {
+          "median": 26.0,
+          "p95": 26.9
+        },
+        "server_execute_total": {
+          "median": 18.0,
+          "p95": 18.0
+        },
+        "server_execute_sql": {
+          "median": 3.0,
+          "p95": 3.9
+        },
+        "server_execute_fetch": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "server_execute_render": {
+          "median": 13.0,
+          "p95": 14.799999999999999
+        }
+      },
+      "server_working_set_bytes": {
+        "max": 49881088,
+        "median": 47415296.0
+      },
+      "execute_cache": {
+        "size": 0,
+        "hit_rate": 0.0
+      }
+    },
+    {
+      "label": "chicago crimes",
+      "source_json": "lab/excel_baseline_chicago.json",
+      "csv": "chicago crimes.csv",
+      "cube": "Chicago Crimes",
+      "row_fields": [
+        "Arrest",
+        "Beat"
+      ],
+      "passes": 3,
+      "requested_transport": {
+        "enable_response_sx": false,
+        "enable_response_xpress": false,
+        "protocol_format": "",
+        "transport_compression": ""
+      },
+      "observed_primary_response": {
+        "content_types": [
+          "text/xml"
+        ],
+        "transports": [
+          "text_xml"
+        ],
+        "response_bytes": {
+          "median": 508630.0,
+          "p95": 508630.0
+        }
+      },
+      "timings_ms": {
+        "excel_total": {
+          "median": 413.83129998575896,
+          "p95": 430.23848002776504
+        },
+        "excel_only": {
+          "median": 313.0615000324324,
+          "p95": 333.5543199904263
+        },
+        "server_http_total": {
+          "median": 102.0,
+          "p95": 117.30000000000001
+        },
+        "server_execute_total": {
+          "median": 91.0,
+          "p95": 106.3
+        },
+        "server_execute_sql": {
+          "median": 29.0,
+          "p95": 34.4
+        },
+        "server_execute_fetch": {
+          "median": 0.0,
+          "p95": 0.0
+        },
+        "server_execute_render": {
+          "median": 62.0,
+          "p95": 71.89999999999999
+        }
+      },
+      "server_working_set_bytes": {
+        "max": 2808954880,
+        "median": 2806595584.0
+      },
+      "execute_cache": {
+        "size": 0,
+        "hit_rate": 0.0
+      }
+    }
+  ]
+}

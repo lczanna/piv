@@ -1,0 +1,85 @@
+catalog: auto
+cubes:
+- name: Model
+  source:
+    duckdb:
+      path: "lab/financials_model_live.duckdb"
+      table: financials_fact
+  measures:
+  - name: COGS
+    column: COGS
+    aggregation: sum
+  - name: Discounts
+    column: Discounts
+    aggregation: sum
+  - name: Gross Sales
+    column: Gross Sales
+    aggregation: sum
+  - name: Manufacturing Price
+    column: Manufacturing Price
+    aggregation: sum
+  - name: Profit
+    column: Profit
+    aggregation: sum
+  - name: Sale Price
+    column: Sale Price
+    aggregation: sum
+  - name: Sales
+    column: Sales
+    aggregation: sum
+  - name: Units Sold
+    column: Units Sold
+    aggregation: sum
+  - name: __Default measure
+    column: Discounts
+    aggregation: sum
+    visible: false
+  dimensions:
+  - name: financials
+    type: regular
+    hierarchy:
+    - name: Date
+      column: Date
+    - name: Month Number
+      column: Month Number
+    - name: Month Name
+      column: Month Name
+    - name: Year
+      column: Year
+    - name: Country
+      column: Country
+    - name: Product
+      column: Product
+    - name: Segment
+      column: Segment
+    - name: Discount Band
+      column: Discount Band
+    - name: COGS
+      column: COGS
+      visible: false
+    - name: Discounts
+      column: Discounts
+      visible: false
+    - name: Gross Sales
+      column: Gross Sales
+      visible: false
+    - name: Manufacturing Price
+      column: Manufacturing Price
+      visible: false
+    - name: Profit
+      column: Profit
+      visible: false
+    - name: Sale Price
+      column: Sale Price
+      visible: false
+    - name: Sales
+      column: Sales
+      visible: false
+    - name: Units Sold
+      column: Units Sold
+      visible: false
+  - name: countries
+    type: regular
+    hierarchy:
+    - name: Country
+      column: country_dim

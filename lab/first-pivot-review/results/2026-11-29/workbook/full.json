@@ -1,0 +1,189 @@
+{
+  "timing_scope": "refresh_and_async_wait_excluding_validation",
+  "server_kind": "go",
+  "server_exe": "<repo>\\var\\benchmarks\\workbook-desktop\\piv-bench.exe",
+  "csv": "<repo>\\var\\benchmarks\\workbook-desktop\\run-20261129-183653\\review.csv",
+  "port": 63996,
+  "connect_port": 63996,
+  "cube": "Review",
+  "row_fields": [
+    "Bucket"
+  ],
+  "column_fields": [],
+  "filter_fields": [
+    "Data Limit"
+  ],
+  "post_filter_fields": [],
+  "filter_selections": {
+    "data limit": "Full data"
+  },
+  "measures": [
+    "Row Count"
+  ],
+  "measure_axis": "default",
+  "excel_render_mode": "fast",
+  "refresh_method": "pivot-table",
+  "model": "",
+  "warmups": 0,
+  "passes": 2,
+  "log_transport_headers": true,
+  "enable_response_sx": true,
+  "enable_response_xpress": true,
+  "enable_binary_discover": false,
+  "protocol_format": "",
+  "transport_compression": "",
+  "connection_string_extra": "",
+  "execute_cache_size": 0,
+  "execute_stream_cache": false,
+  "execute_cache_pin_base": false,
+  "execute_prewarm_enabled": false,
+  "execute_initial_prewarm_enabled": false,
+  "inspect_filter_items": false,
+  "filter_items": null,
+  "server_log": "<repo>\\var\\benchmarks\\workbook-desktop\\run-20261129-183653\\full.log",
+  "server_out_log": "<repo>\\var\\benchmarks\\workbook-desktop\\run-20261129-183653\\full.log.out.log",
+  "records": [
+    {
+      "pass_index": 1,
+      "excel_total_ms": 176.97830009274185,
+      "excel_only_ms": 165.97830009274185,
+      "validation_ms": 95.88540007825941,
+      "table_rows": 1502,
+      "table_cols": 2,
+      "body_rows": 1501,
+      "body_cols": 1,
+      "last_row_labels": [
+        "id999"
+      ],
+      "last_row_values": [
+        1.0
+      ],
+      "server_working_set_bytes": 60817408,
+      "filter_items": null,
+      "window": {
+        "request_count": 10,
+        "execute_count": 3,
+        "discover_count": 7,
+        "server_execute_total_ms": 0.0,
+        "server_execute_sql_ms": 0.0,
+        "server_execute_fetch_ms": 0.0,
+        "server_execute_render_ms": 0.0,
+        "server_http_read_ms": 6.0,
+        "server_http_dispatch_ms": 1.0,
+        "server_http_write_ms": 2.0,
+        "server_http_total_ms": 11.0,
+        "server_execute_http_total_ms": 5.0,
+        "server_non_execute_http_total_ms": 6.0,
+        "response_content_types": [
+          "application/sx+xpress",
+          "text/xml"
+        ],
+        "response_transports": [
+          "binary_xpress",
+          "text_xml"
+        ],
+        "execute_cache_hit_rate": 0.0,
+        "primary_native_request": {
+          "mdx": "SELECT NON EMPTY Hierarchize({DrilldownLevel({[Review].[Bucket].[All]},,,INCLUDE_CALC_MEMBERS)}) DIMENSION PROPERTIES PARENT_UNIQUE_NAME,HIERARCHY_UNIQUE_NAME,[Review].[Bucket]KEY0,[Review].[Bucket]NAME,[Review].[Bucket]MEMBER_VALUE ON COLUMNS FROM [Review] WHERE ([Data Limit].[Data Limit].&[Full data],[Measures].[Row Count]) CELL PROPERTIES VALUE",
+          "response_bytes": 22802,
+          "response_content_type": "application/sx+xpress",
+          "response_transport": "binary_xpress",
+          "response_caps": "1,0,0,1,1",
+          "execute_total_ms": null,
+          "sql_ms": null,
+          "fetch_ms": null,
+          "render_ms": null,
+          "http_write_ms": 1.0,
+          "http_total_ms": 3.0,
+          "layout_ms": null,
+          "axis_tuples_ms": null,
+          "data_limit_ms": null,
+          "cell_eval_ms": null,
+          "visible_cell_eval_ms": null,
+          "others_aggregate_ms": null,
+          "render_write_ms": null,
+          "data_limit_axis": "",
+          "hidden_tuples": null,
+          "data_limit_fast": null,
+          "encode_or_buffer_ms": 0.0,
+          "xpress_compress_ms": 0.0,
+          "socket_write_ms": 1.0,
+          "xpress_chunks": 3,
+          "xpress_input_bytes": 187181,
+          "xpress_output_bytes": 22802
+        }
+      }
+    },
+    {
+      "pass_index": 2,
+      "excel_total_ms": 176.41489999368787,
+      "excel_only_ms": 168.41489999368787,
+      "validation_ms": 77.8635999886319,
+      "table_rows": 1502,
+      "table_cols": 2,
+      "body_rows": 1501,
+      "body_cols": 1,
+      "last_row_labels": [
+        "id999"
+      ],
+      "last_row_values": [
+        1.0
+      ],
+      "server_working_set_bytes": 60915712,
+      "filter_items": null,
+      "window": {
+        "request_count": 10,
+        "execute_count": 3,
+        "discover_count": 7,
+        "server_execute_total_ms": 0.0,
+        "server_execute_sql_ms": 0.0,
+        "server_execute_fetch_ms": 0.0,
+        "server_execute_render_ms": 0.0,
+        "server_http_read_ms": 3.0,
+        "server_http_dispatch_ms": 1.0,
+        "server_http_write_ms": 2.0,
+        "server_http_total_ms": 8.0,
+        "server_execute_http_total_ms": 4.0,
+        "server_non_execute_http_total_ms": 4.0,
+        "response_content_types": [
+          "application/sx+xpress",
+          "text/xml"
+        ],
+        "response_transports": [
+          "binary_xpress",
+          "text_xml"
+        ],
+        "execute_cache_hit_rate": 0.0,
+        "primary_native_request": {
+          "mdx": "SELECT NON EMPTY Hierarchize({DrilldownLevel({[Review].[Bucket].[All]},,,INCLUDE_CALC_MEMBERS)}) DIMENSION PROPERTIES PARENT_UNIQUE_NAME,HIERARCHY_UNIQUE_NAME,[Review].[Bucket]KEY0,[Review].[Bucket]NAME,[Review].[Bucket]MEMBER_VALUE ON COLUMNS FROM [Review] WHERE ([Data Limit].[Data Limit].&[Full data],[Measures].[Row Count]) CELL PROPERTIES VALUE",
+          "response_bytes": 22810,
+          "response_content_type": "application/sx+xpress",
+          "response_transport": "binary_xpress",
+          "response_caps": "1,0,0,1,1",
+          "execute_total_ms": null,
+          "sql_ms": null,
+          "fetch_ms": null,
+          "render_ms": null,
+          "http_write_ms": 1.0,
+          "http_total_ms": 1.0,
+          "layout_ms": null,
+          "axis_tuples_ms": null,
+          "data_limit_ms": null,
+          "cell_eval_ms": null,
+          "visible_cell_eval_ms": null,
+          "others_aggregate_ms": null,
+          "render_write_ms": null,
+          "data_limit_axis": "",
+          "hidden_tuples": null,
+          "data_limit_fast": null,
+          "encode_or_buffer_ms": 0.0,
+          "xpress_compress_ms": 0.0,
+          "socket_write_ms": 1.0,
+          "xpress_chunks": 3,
+          "xpress_input_bytes": 187181,
+          "xpress_output_bytes": 22810
+        }
+      }
+    }
+  ]
+}

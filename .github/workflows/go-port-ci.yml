@@ -1,0 +1,68 @@
+name: go-port-ci
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+
+jobs:
+  go-and-endpoint-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Setup uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Sync Python deps
+        run: uv sync --python 3.11 --extra dev
+
+      - name: Run Go tests (default)
+        run: go test -buildvcs=false ./...
+
+      - name: Run Go race tests
+        env:
+          CGO_ENABLED: "1"
+        run: go test -buildvcs=false -race ./...
+
+      # Build first: compiling the DuckDB cgo driver takes minutes on a fresh
+      # runner, far longer than any fixed sleep.
+      - name: Build Go server (DuckDB)
+        env:
+          CGO_ENABLED: "1"
+        run: go build -buildvcs=false -tags duckdb -o "$RUNNER_TEMP/piv-xmla-server" ./cmd/piv
+
+      - name: Start Go XMLA server
+        run: |
+          nohup "$RUNNER_TEMP/piv-xmla-server" serve tests/fixtures/sample_sales.csv --port 18080 --no-open >/tmp/piv-server.log 2>&1 &
+          echo $! > /tmp/piv-server.pid
+          for i in $(seq 1 90); do
+            if curl -s -o /dev/null http://127.0.0.1:18080/; then echo "server up after ${i}s"; exit 0; fi
+            sleep 1
+          done
+          echo "server did not start within 90s"; cat /tmp/piv-server.log; exit 1
+
+      - name: Python integration checks against Go endpoint
+        env:
+          PIV_SERVER_URL: http://127.0.0.1:18080/xmla
+        run: |
+          uv run --python 3.11 --extra dev python -m pytest tests/test_go_endpoint_smoke.py tests/test_go_replay_fixtures.py -q
+
+      - name: Stop Go server
+        if: always()
+        run: |
+          if [ -f /tmp/piv-server.pid ]; then
+            kill "$(cat /tmp/piv-server.pid)" || true
+          fi
+          cat /tmp/piv-server.log || true

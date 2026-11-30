@@ -1,0 +1,282 @@
+[
+  {
+    "round": 1,
+    "case": "ranked-1000",
+    "engine": "duckdb",
+    "ms": 35.2594,
+    "answer": "402000"
+  },
+  {
+    "round": 1,
+    "case": "ranked-1000",
+    "engine": "polars",
+    "ms": 17.131200060248375,
+    "answer": "402000"
+  },
+  {
+    "round": 1,
+    "case": "per-parent-top-100",
+    "engine": "polars",
+    "ms": 29.220700031146407,
+    "answer": "321600"
+  },
+  {
+    "round": 1,
+    "case": "per-parent-top-100",
+    "engine": "duckdb",
+    "ms": 72.6153,
+    "answer": "321600"
+  },
+  {
+    "round": 1,
+    "case": "grouping-sets",
+    "engine": "duckdb",
+    "ms": 12.2473,
+    "answer": "-2532"
+  },
+  {
+    "round": 1,
+    "case": "grouping-sets",
+    "engine": "polars",
+    "ms": 7.568799890577793,
+    "answer": "-2532"
+  },
+  {
+    "round": 1,
+    "case": "filtered-sum",
+    "engine": "polars",
+    "ms": 3.3099999418482184,
+    "answer": "296"
+  },
+  {
+    "round": 1,
+    "case": "filtered-sum",
+    "engine": "duckdb",
+    "ms": 4.7407,
+    "answer": "296"
+  },
+  {
+    "round": 2,
+    "case": "per-parent-top-100",
+    "engine": "polars",
+    "ms": 27.342399931512773,
+    "answer": "321600"
+  },
+  {
+    "round": 2,
+    "case": "per-parent-top-100",
+    "engine": "duckdb",
+    "ms": 69.6149,
+    "answer": "321600"
+  },
+  {
+    "round": 2,
+    "case": "grouping-sets",
+    "engine": "duckdb",
+    "ms": 12.3874,
+    "answer": "-2532"
+  },
+  {
+    "round": 2,
+    "case": "grouping-sets",
+    "engine": "polars",
+    "ms": 7.706500007770956,
+    "answer": "-2532"
+  },
+  {
+    "round": 2,
+    "case": "filtered-sum",
+    "engine": "polars",
+    "ms": 3.20759997703135,
+    "answer": "296"
+  },
+  {
+    "round": 2,
+    "case": "filtered-sum",
+    "engine": "duckdb",
+    "ms": 5.0276,
+    "answer": "296"
+  },
+  {
+    "round": 2,
+    "case": "ranked-1000",
+    "engine": "duckdb",
+    "ms": 33.8821,
+    "answer": "402000"
+  },
+  {
+    "round": 2,
+    "case": "ranked-1000",
+    "engine": "polars",
+    "ms": 15.297100064344704,
+    "answer": "402000"
+  },
+  {
+    "round": 3,
+    "case": "grouping-sets",
+    "engine": "duckdb",
+    "ms": 14.1376,
+    "answer": "-2532"
+  },
+  {
+    "round": 3,
+    "case": "grouping-sets",
+    "engine": "polars",
+    "ms": 6.993000046350062,
+    "answer": "-2532"
+  },
+  {
+    "round": 3,
+    "case": "filtered-sum",
+    "engine": "polars",
+    "ms": 3.435299964621663,
+    "answer": "296"
+  },
+  {
+    "round": 3,
+    "case": "filtered-sum",
+    "engine": "duckdb",
+    "ms": 4.8182,
+    "answer": "296"
+  },
+  {
+    "round": 3,
+    "case": "ranked-1000",
+    "engine": "duckdb",
+    "ms": 34.6671,
+    "answer": "402000"
+  },
+  {
+    "round": 3,
+    "case": "ranked-1000",
+    "engine": "polars",
+    "ms": 14.760199934244156,
+    "answer": "402000"
+  },
+  {
+    "round": 3,
+    "case": "per-parent-top-100",
+    "engine": "polars",
+    "ms": 26.466300012543797,
+    "answer": "321600"
+  },
+  {
+    "round": 3,
+    "case": "per-parent-top-100",
+    "engine": "duckdb",
+    "ms": 77.8273,
+    "answer": "321600"
+  },
+  {
+    "round": 4,
+    "case": "filtered-sum",
+    "engine": "polars",
+    "ms": 3.2695999834686518,
+    "answer": "296"
+  },
+  {
+    "round": 4,
+    "case": "filtered-sum",
+    "engine": "duckdb",
+    "ms": 4.6342,
+    "answer": "296"
+  },
+  {
+    "round": 4,
+    "case": "ranked-1000",
+    "engine": "duckdb",
+    "ms": 34.8928,
+    "answer": "402000"
+  },
+  {
+    "round": 4,
+    "case": "ranked-1000",
+    "engine": "polars",
+    "ms": 15.388999949209392,
+    "answer": "402000"
+  },
+  {
+    "round": 4,
+    "case": "per-parent-top-100",
+    "engine": "polars",
+    "ms": 26.90900000743568,
+    "answer": "321600"
+  },
+  {
+    "round": 4,
+    "case": "per-parent-top-100",
+    "engine": "duckdb",
+    "ms": 73.0254,
+    "answer": "321600"
+  },
+  {
+    "round": 4,
+    "case": "grouping-sets",
+    "engine": "duckdb",
+    "ms": 12.8059,
+    "answer": "-2532"
+  },
+  {
+    "round": 4,
+    "case": "grouping-sets",
+    "engine": "polars",
+    "ms": 7.383399992249906,
+    "answer": "-2532"
+  },
+  {
+    "round": 5,
+    "case": "ranked-1000",
+    "engine": "duckdb",
+    "ms": 36.2971,
+    "answer": "402000"
+  },
+  {
+    "round": 5,
+    "case": "ranked-1000",
+    "engine": "polars",
+    "ms": 15.30640001874417,
+    "answer": "402000"
+  },
+  {
+    "round": 5,
+    "case": "per-parent-top-100",
+    "engine": "polars",
+    "ms": 27.98330003861338,
+    "answer": "321600"
+  },
+  {
+    "round": 5,
+    "case": "per-parent-top-100",
+    "engine": "duckdb",
+    "ms": 76.6361,
+    "answer": "321600"
+  },
+  {
+    "round": 5,
+    "case": "grouping-sets",
+    "engine": "duckdb",
+    "ms": 13.5813,
+    "answer": "-2532"
+  },
+  {
+    "round": 5,
+    "case": "grouping-sets",
+    "engine": "polars",
+    "ms": 16.455800039693713,
+    "answer": "-2532"
+  },
+  {
+    "round": 5,
+    "case": "filtered-sum",
+    "engine": "polars",
+    "ms": 3.472000011242926,
+    "answer": "296"
+  },
+  {
+    "round": 5,
+    "case": "filtered-sum",
+    "engine": "duckdb",
+    "ms": 4.6622,
+    "answer": "296"
+  }
+]
