@@ -1,0 +1,13 @@
+# Local-only developer tooling. It stays in the working copy but is left out of
+# `git archive`, which builds the public snapshot published to GitHub.
+*.py export-ignore
+pyproject.toml export-ignore
+uv.lock export-ignore
+pytest.ini export-ignore
+.githooks export-ignore
+tests export-ignore
+lab export-ignore
+docs/development/agent-readiness.md export-ignore
+docs/development/go-cutover-checklist.md export-ignore
+CLAUDE.md export-ignore
+AGENTS.md export-ignore

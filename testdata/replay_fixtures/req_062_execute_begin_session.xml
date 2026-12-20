@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/"
+               xmlns:xmla="urn:schemas-microsoft-com:xml-analysis">
+  <soap:Header>
+    <xmla:BeginSession soap:mustUnderstand="1"/>
+  </soap:Header>
+  <soap:Body>
+    <xmla:Execute>
+      <xmla:Command><xmla:Statement/></xmla:Command>
+      <xmla:Properties><xmla:PropertyList/></xmla:Properties>
+    </xmla:Execute>
+  </soap:Body>
+</soap:Envelope>

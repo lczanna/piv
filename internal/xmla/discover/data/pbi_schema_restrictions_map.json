@@ -1,0 +1,4444 @@
+{
+  "DBSCHEMA_CATALOGS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DBSCHEMA_TABLES": [
+    {
+      "Name": "TABLE_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TABLE_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TABLE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TABLE_TYPE",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TABLE_OLAP_TYPE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DBSCHEMA_COLUMNS": [
+    {
+      "Name": "TABLE_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TABLE_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TABLE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "COLUMN_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "COLUMN_OLAP_TYPE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DBSCHEMA_PROVIDER_TYPES": [
+    {
+      "Name": "DATA_TYPE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "BEST_MATCH",
+      "Type": "xsd:boolean"
+    }
+  ],
+  "MDSCHEMA_CUBES": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "BASE_CUBE_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "MDSCHEMA_DIMENSIONS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "DIMENSION_VISIBILITY",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_HIERARCHIES": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HIERARCHY_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HIERARCHY_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HIERARCHY_ORIGIN",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "HIERARCHY_VISIBILITY",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_LEVELS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HIERARCHY_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LEVEL_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LEVEL_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LEVEL_ORIGIN",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "LEVEL_VISIBILITY",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_MEASURES": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASUREGROUP_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "MEASURE_VISIBILITY",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_PROPERTIES": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HIERARCHY_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LEVEL_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEMBER_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PROPERTY_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PROPERTY_TYPE",
+      "Type": "xsd:short"
+    },
+    {
+      "Name": "PROPERTY_CONTENT_TYPE",
+      "Type": "xsd:short"
+    },
+    {
+      "Name": "PROPERTY_ORIGIN",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "PROPERTY_VISIBILITY",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_MEMBERS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HIERARCHY_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LEVEL_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LEVEL_NUMBER",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "MEMBER_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEMBER_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEMBER_CAPTION",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEMBER_TYPE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "TREE_OP",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "SCOPE",
+      "Type": "xsd:int"
+    }
+  ],
+  "MDSCHEMA_FUNCTIONS": [
+    {
+      "Name": "LIBRARY_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "INTERFACE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FUNCTION_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ORIGIN",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "MDSCHEMA_ACTIONS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ACTION_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ACTION_TYPE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "COORDINATE",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "COORDINATE_TYPE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "INVOCATION",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_SETS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SET_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCOPE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "HIERARCHY_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "SET_EVALUATION_CONTEXT",
+      "Type": "xsd:int"
+    }
+  ],
+  "DISCOVER_INSTANCES": [
+    {
+      "Name": "INSTANCE_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "MDSCHEMA_KPIS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "KPI_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_SOURCE",
+      "Type": "xsd:unsignedShort"
+    },
+    {
+      "Name": "SCOPE",
+      "Type": "xsd:int"
+    }
+  ],
+  "MDSCHEMA_MEASUREGROUPS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASUREGROUP_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "MDSCHEMA_MEASUREGROUP_DIMENSIONS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASUREGROUP_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_VISIBILITY",
+      "Type": "xsd:unsignedShort"
+    }
+  ],
+  "MDSCHEMA_INPUT_DATASOURCES": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SCHEMA_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DATASOURCE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DATASOURCE_TYPE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_SERVICES": [
+    {
+      "Name": "SERVICE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SERVICE_TYPE_ID",
+      "Type": "xsd:unsignedInt"
+    }
+  ],
+  "DMSCHEMA_MINING_SERVICE_PARAMETERS": [
+    {
+      "Name": "SERVICE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PARAMETER_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_FUNCTIONS": [
+    {
+      "Name": "SERVICE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FUNCTION_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_MODEL_CONTENT": [
+    {
+      "Name": "MODEL_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ATTRIBUTE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "NODE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "NODE_UNIQUE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "NODE_TYPE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "NODE_GUID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "NODE_CAPTION",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TREE_OPERATION",
+      "Type": "xsd:unsignedInt"
+    }
+  ],
+  "DMSCHEMA_MINING_MODEL_XML": [
+    {
+      "Name": "MODEL_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_TYPE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_MODEL_CONTENT_PMML": [
+    {
+      "Name": "MODEL_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_TYPE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_MODELS": [
+    {
+      "Name": "MODEL_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_TYPE",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SERVICE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SERVICE_TYPE_ID",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "MINING_STRUCTURE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_COLUMNS": [
+    {
+      "Name": "MODEL_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MODEL_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "COLUMN_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_STRUCTURES": [
+    {
+      "Name": "STRUCTURE_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "STRUCTURE_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "STRUCTURE_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DMSCHEMA_MINING_STRUCTURE_COLUMNS": [
+    {
+      "Name": "STRUCTURE_CATALOG",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "STRUCTURE_SCHEMA",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "STRUCTURE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "COLUMN_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_DATASOURCES": [
+    {
+      "Name": "DataSourceName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "URL",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ProviderName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ProviderType",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "AuthenticationMode",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_PROPERTIES": [
+    {
+      "Name": "PropertyName",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_SCHEMA_ROWSETS": [
+    {
+      "Name": "SchemaName",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_ENUMERATORS": [
+    {
+      "Name": "EnumName",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_KEYWORDS": [
+    {
+      "Name": "Keyword",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_LITERALS": [
+    {
+      "Name": "LiteralName",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_XML_METADATA": [
+    {
+      "Name": "DatabaseID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DimensionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CubeID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MeasureGroupID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PerspectiveID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DimensionPermissionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RoleID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DatabasePermissionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MiningModelID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MiningModelPermissionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DataSourceID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MiningStructureID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "AggregationDesignID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TraceID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MiningStructurePermissionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CubePermissionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "AssemblyID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MdxScriptID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DataSourceViewID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DataSourcePermissionID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CalculatedColumns",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ObjectExpansion",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DBWorkloadGroupID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ResourcePoolID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedAfter",
+      "Type": "xsd:dateTime"
+    }
+  ],
+  "DISCOVER_TRACES": [
+    {
+      "Name": "TraceID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_TRACE_DEFINITION_PROVIDERINFO": [
+    {
+      "Name": "Data",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_XEVENT_PACKAGES": [
+    {
+      "Name": "NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "uuid"
+    }
+  ],
+  "DISCOVER_XEVENT_OBJECTS": [
+    {
+      "Name": "NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_TYPE",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_XEVENT_OBJECT_COLUMNS": [
+    {
+      "Name": "OBJECT_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_XEVENT_SESSION_TARGETS": [
+    {
+      "Name": "XESessionName",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_XEVENT_SESSIONS": [
+    {
+      "Name": "XESessionName",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_TRACE_COLUMNS": [
+    {
+      "Name": "Data",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_TRACE_EVENT_CATEGORIES": [
+    {
+      "Name": "Data",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_MEMORYUSAGE": [
+    {
+      "Name": "SPID",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "MemoryUsed",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "BaseObjectType",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "Shrinkable",
+      "Type": "xsd:boolean"
+    }
+  ],
+  "DISCOVER_MEMORYGRANT": [
+    {
+      "Name": "SPID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_LOCKS": [
+    {
+      "Name": "SPID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "LOCK_TRANSACTION_ID",
+      "Type": "uuid"
+    },
+    {
+      "Name": "LOCK_OBJECT_ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LOCK_STATUS",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "LOCK_TYPE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "LOCK_MIN_TOTAL_MS",
+      "Type": "xsd:long"
+    }
+  ],
+  "DISCOVER_CONNECTIONS": [
+    {
+      "Name": "CONNECTION_ID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "CONNECTION_USER_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CONNECTION_IMPERSONATED_USER_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CONNECTION_HOST_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CONNECTION_ELAPSED_TIME_MS",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "CONNECTION_LAST_COMMAND_ELAPSED_TIME_MS",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "CONNECTION_IDLE_TIME_MS",
+      "Type": "xsd:long"
+    }
+  ],
+  "DISCOVER_SESSIONS": [
+    {
+      "Name": "SESSION_ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SESSION_SPID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SESSION_CONNECTION_ID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SESSION_USER_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SESSION_CURRENT_DATABASE",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SESSION_ELAPSED_TIME_MS",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SESSION_CPU_TIME_MS",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SESSION_IDLE_TIME_MS",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SESSION_STATUS",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RESTRICT_CATALOG_ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "REQUEST_ACTIVITY_ID",
+      "Type": "uuid"
+    },
+    {
+      "Name": "CLIENT_ACTIVITY_ID",
+      "Type": "uuid"
+    }
+  ],
+  "DISCOVER_JOBS": [
+    {
+      "Name": "SPID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "JOB_ID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "JOB_DESCRIPTION",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "JOB_THREADPOOL_ID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "JOB_MIN_TOTAL_TIME_MS",
+      "Type": "xsd:long"
+    }
+  ],
+  "DISCOVER_TRANSACTIONS": [
+    {
+      "Name": "TRANSACTION_ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TRANSACTION_SESSION_ID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_DB_CONNECTIONS": [
+    {
+      "Name": "CONNECTION_ID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "CONNECTION_IN_USE",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "CONNECTION_SERVER_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CONNECTION_CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CONNECTION_SPID",
+      "Type": "xsd:int"
+    }
+  ],
+  "DISCOVER_MASTER_KEY": [
+    {
+      "Name": "KEY",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_PERFORMANCE_COUNTERS": [
+    {
+      "Name": "PERF_COUNTER_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_LOCATIONS": [
+    {
+      "Name": "LOCATION_BACKUP_FILE_PATHNAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LOCATION_PASSWORD",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_POWERBI_ROLES": [
+    {
+      "Name": "ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LINEAGE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_POWERBI_DATASOURCES": [
+    {
+      "Name": "ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_PARTITION_DIMENSION_STAT": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_GROUP_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PARTITION_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_PARTITION_STAT": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_GROUP_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PARTITION_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_DIMENSION_STAT": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DIMENSION_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_M_EXPRESSIONS": [],
+  "DISCOVER_MODEL_SECURITY": [
+    {
+      "Name": "DatabaseID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_OBJECT_COUNTERS": [],
+  "DISCOVER_MEM_STATS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_DB_MEM_STATS": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_COMMANDS": [
+    {
+      "Name": "SESSION_SPID",
+      "Type": "xsd:int"
+    }
+  ],
+  "DISCOVER_COMMAND_OBJECTS": [
+    {
+      "Name": "SESSION_SPID",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SESSION_ID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_PARENT_PATH",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_ID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_OBJECT_ACTIVITY": [
+    {
+      "Name": "OBJECT_PARENT_PATH",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_ID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_OBJECT_MEMORY_USAGE": [
+    {
+      "Name": "OBJECT_PARENT_PATH",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_ID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_STORAGE_TABLES": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_GROUP_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_STORAGE_TABLE_COLUMNS": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_GROUP_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_STORAGE_TABLE_COLUMN_SEGMENTS": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CUBE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MEASURE_GROUP_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PARTITION_NAME",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_CALC_DEPENDENCY": [
+    {
+      "Name": "DATABASE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_TYPE",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "QUERY",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "KIND",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OBJECT_CATEGORY",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_CSDL_METADATA": [
+    {
+      "Name": "CATALOG_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PERSPECTIVE_NAME",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "VERSION",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IGNORE_TRANSLATIONS",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "PRINT_ALL_TRANSLATIONS",
+      "Type": "xsd:boolean"
+    }
+  ],
+  "DISCOVER_RESOURCE_POOLS": [
+    {
+      "Name": "ResourcePoolID",
+      "Type": "xsd:string"
+    }
+  ],
+  "DISCOVER_RING_BUFFERS": [
+    {
+      "Name": "XESessionName",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_MODEL": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "StorageLocation",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DefaultMode",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DefaultDataView",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Culture",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Collation",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "DefaultMeasureID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DefaultPowerBIDataSourceVersion",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ForceUniqueNames",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DiscourageImplicitMeasures",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DataSourceVariablesOverrideBehavior",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DataSourceDefaultMaxConnections",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SourceQueryCulture",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MAttributes",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DiscourageCompositeModels",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "MaxParallelismPerRefresh",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_DATA_SOURCES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ImpersonationMode",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Account",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MaxConnections",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Isolation",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Timeout",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Provider",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "ConnectionDetails",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Options",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_TABLES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SystemObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DataCategory",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsHidden",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "TableStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SystemFlags",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ShowAsVariationsOnly",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsPrivate",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DefaultDetailRowsDefinitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "AlternateSourcePrecedence",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RefreshPolicyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "CalculationGroupID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ExcludeFromModelRefresh",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SystemManaged",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "ExcludeFromAutomaticAggregations",
+      "Type": "xsd:boolean"
+    }
+  ],
+  "TMSCHEMA_COLUMNS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SystemObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ExplicitName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "InferredName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ExplicitDataType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "InferredDataType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DataCategory",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsHidden",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "IsUnique",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsKey",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsNullable",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "Alignment",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "TableDetailPosition",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "IsDefaultLabel",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsDefaultImage",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "SummarizeBy",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ColumnStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "SourceColumn",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnOriginID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FormatString",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsAvailableInMDX",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "SortByColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "AttributeHierarchyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RefreshedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RefreshedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SystemFlags",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "KeepUniqueRows",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DisplayOrdinal",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SourceProviderType",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DisplayFolder",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "EncodingHint",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RelatedColumnDetailsID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "AlternateOfID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "EvaluationBehavior",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_ATTRIBUTE_HIERARCHIES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "AttributeHierarchyStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RefreshedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RefreshedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_PARTITIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SystemObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DataSourceID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "QueryDefinition",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "PartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Mode",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DataView",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RefreshedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RefreshedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SystemFlags",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RetainDataTillForceCalculate",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "RangeStart",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RangeEnd",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RangeGranularity",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RefreshBookmark",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "QueryGroupID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ExpressionSourceID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "MAttributes",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SchemaName",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_RELATIONSHIPS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsActive",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "CrossFilteringBehavior",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "JoinOnDateBehavior",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RelyOnReferentialIntegrity",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "FromTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "FromColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "FromCardinality",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ToTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ToColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ToCardinality",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RelationshipStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RelationshipStorage2ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RefreshedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RefreshedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "SecurityFilteringBehavior",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_MEASURES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DataType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FormatString",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsHidden",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "KPIID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "IsSimpleMeasure",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DisplayFolder",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DetailRowsDefinitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DataCategory",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FormatStringDefinitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_HIERARCHIES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsHidden",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "HierarchyStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "RefreshedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "RefreshedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "DisplayFolder",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HideMembers",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_LEVELS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HierarchyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Ordinal",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_ANNOTATIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Value",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_KPIS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MeasureID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TargetDescription",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TargetExpression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TargetFormatString",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "StatusGraphic",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "StatusDescription",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "StatusExpression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TrendGraphic",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TrendDescription",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TrendExpression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_CULTURES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LinguisticMetadataID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_OBJECT_TRANSLATIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CultureID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Property",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Value",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_LINGUISTIC_METADATA": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CultureID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_STORAGE_FOLDERS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "OwnerID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "OwnerType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Path",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_STORAGE_FILES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "OwnerID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "OwnerType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StorageFolderID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "FileName",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_TABLE_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Version",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Settings",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RIViolationCount",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "StorageFolderID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_COLUMN_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "StoragePosition",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DictionaryStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Settings",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnFlags",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Collation",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "OrderByColumn",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Locale",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "BinaryCharacters",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_DistinctStates",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_MinDataID",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "Statistics_MaxDataID",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "Statistics_OriginalMinSegmentDataID",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "Statistics_RLESortOrder",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_RowCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_HasNulls",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "Statistics_RLERuns",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_OthersRLERuns",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_Usage",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_DBType",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_XMType",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_CompressionType",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_CompressionParam",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Statistics_EncodingHint",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "IsDeltaPartitionColumn",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DeltaColumnMappingPhysicalName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DeltaColumnMappingId",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "FramedSourceColumn",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DeltaColumnPrimitiveType",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "DeltaTableColumnStorageID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_PARTITION_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "StoragePosition",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "SegmentMapStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DataObjectId",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StorageFolderID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_SEGMENT_MAP_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RecordCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SegmentCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RecordsPerSegment",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_DICTIONARY_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DataType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DataVersion",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "BaseId",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Magnitude",
+      "Type": "xsd:double"
+    },
+    {
+      "Name": "LastId",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "IsNullable",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsUnique",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsOperatingOn32",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "DictionaryFlags",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "StorageFileID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_COLUMN_PARTITION_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DataVersion",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "SegmentStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "StorageFileID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_SEGMENT_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnPartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SegmentCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "StorageFileID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_RELATIONSHIP_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RelationshipID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DefinitionType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Cardinality",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Flags",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RelationshipIndexStorageID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_RELATIONSHIP_INDEX_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RelationshipStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RelationshipID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "IndexType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Flags",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RecordCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SecondaryRecordCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "StorageFolderID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "StorageFileID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SystemTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SecondarySystemTableID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_ATTRIBUTE_HIERARCHY_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "AttributeHierarchyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SortOrder",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "OptimizationLevel",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "MaterializationType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ColumnPositionToData",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ColumnDataToPosition",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DistinctDataCount",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DataVersion",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StorageFileID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SystemTableID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_HIERARCHY_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "HierarchyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LevelDefinition",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MaterializationType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "StructureType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "SystemTableID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_PERSPECTIVES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_PERSPECTIVE_TABLES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PerspectiveID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "IncludeAll",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_PERSPECTIVE_COLUMNS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PerspectiveTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PerspectiveID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_PERSPECTIVE_HIERARCHIES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PerspectiveTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PerspectiveID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "HierarchyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_PERSPECTIVE_MEASURES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PerspectiveTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PerspectiveID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "MeasureID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_ROLES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModelPermission",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_ROLE_MEMBERSHIPS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RoleID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "MemberName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MemberID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IdentityProvider",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "MemberType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_TABLE_PERMISSIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RoleID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "FilterExpression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "MetadataPermission",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_VARIATIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RelationshipID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DefaultHierarchyID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DefaultColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "IsDefault",
+      "Type": "xsd:boolean"
+    }
+  ],
+  "TMSCHEMA_SETS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsDynamic",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "IsHidden",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "DisplayFolder",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_PERSPECTIVE_SETS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PerspectiveTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PerspectiveID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "SetID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_EXTENDED_PROPERTIES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Value",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_EXPRESSIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Kind",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "QueryGroupID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ParameterValuesColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "MAttributes",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RemoteParameterName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ExpressionSourceID",
+      "Type": "xsd:unsignedLong"
+    }
+  ],
+  "TMSCHEMA_COLUMN_PERMISSIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TablePermissionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RoleID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "MetadataPermission",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_DETAIL_ROWS_DEFINITIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_RELATED_COLUMN_DETAILS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_GROUP_BY_COLUMNS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RelatedColumnDetailsID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "GroupingColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_CALCULATION_GROUPS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Precedence",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_CALCULATION_ITEMS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CalculationGroupID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "FormatStringDefinitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Ordinal",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_ALTERNATE_OF_DEFINITIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "BaseColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "BaseTableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Summarization",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_REFRESH_POLICIES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PolicyType",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RollingWindowGranularity",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "RollingWindowPeriods",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "IncrementalGranularity",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "IncrementalPeriods",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "IncrementalPeriodsOffset",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "PollingExpression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceExpression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Mode",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_FORMAT_STRING_DEFINITIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_QUERY_GROUPS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Folder",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_ANALYTICS_AIMETADATA": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_CHANGED_PROPERTIES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Property",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_EXCLUDED_ARTIFACTS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ObjectType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "ArtifactType",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "Reference",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_GENERAL_SEGMENT_MAP_SEGMENT_METADATA_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SegmentMapStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "RecordCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Ordinal",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_DELTA_TABLE_METADATA_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RootLocation",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CurrentVersion",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableObjectID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DatamartObjectID",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FramedSchemaName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "FallbackReason",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "DeltaColumnMappingMode",
+      "Type": "xsd:unsignedInt"
+    },
+    {
+      "Name": "DeltaLogETag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ArtifactObjectId",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ArtifactSecurityVersion",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_PARQUET_FILE_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DeltaTableMetadataStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Size",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "Location",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CreatedVersion",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DeletedVersion",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "RowgroupCount",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Ordinal",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "ETag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DeletionVectorFileLocation",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "DeletionVectorBitmapOffset",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DeletionVectorBitmapSize",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "DeletionVectorFileETag",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_DATA_COVERAGE_DEFINITIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "PartitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_CALCULATION_EXPRESSIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CalculationGroupID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "FormatStringDefinitionID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "SelectionMode",
+      "Type": "xsd:long"
+    }
+  ],
+  "TMSCHEMA_CALENDARS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_CALENDAR_COLUMN_GROUPS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CalendarID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TimeUnit",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_CALENDAR_COLUMN_REFERENCES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "CalendarColumnGroupID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "CalendarID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "IsPrimaryColumn",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    }
+  ],
+  "TMSCHEMA_FUNCTIONS": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Expression",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "IsHidden",
+      "Type": "xsd:boolean"
+    },
+    {
+      "Name": "State",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "ModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "StructureModifiedTime",
+      "Type": "xsd:dateTime"
+    },
+    {
+      "Name": "StructureModifiedTimeOp",
+      "Type": "xsd:int"
+    },
+    {
+      "Name": "LineageTag",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "SourceLineageTag",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_BINDING_INFO_COLLECTION": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "Name",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Description",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "Type",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "ConnectionId",
+      "Type": "xsd:string"
+    }
+  ],
+  "TMSCHEMA_DELTA_TABLE_COLUMN_STORAGES": [
+    {
+      "Name": "DatabaseName",
+      "Type": "xsd:string"
+    },
+    {
+      "Name": "ColumnStorageID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ColumnID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "TableID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "ID",
+      "Type": "xsd:unsignedLong"
+    },
+    {
+      "Name": "UncompressedSize",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "MinCardinality",
+      "Type": "xsd:long"
+    },
+    {
+      "Name": "MaxCardinality",
+      "Type": "xsd:long"
+    }
+  ]
+}

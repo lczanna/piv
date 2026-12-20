@@ -1,0 +1,1005 @@
+{
+  "fields": [
+    "SchemaName",
+    "SchemaGuid",
+    "Restrictions",
+    "Description",
+    "RestrictionsMask"
+  ],
+  "rows": [
+    {
+      "SchemaName": "DBSCHEMA_CATALOGS",
+      "SchemaGuid": "{C8B52211-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DBSCHEMA_TABLES",
+      "SchemaGuid": "{C8B52229-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DBSCHEMA_COLUMNS",
+      "SchemaGuid": "{C8B52214-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DBSCHEMA_PROVIDER_TYPES",
+      "SchemaGuid": "{C8B5222C-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "MDSCHEMA_CUBES",
+      "SchemaGuid": "{C8B522D8-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "MDSCHEMA_DIMENSIONS",
+      "SchemaGuid": "{C8B522D9-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "MDSCHEMA_HIERARCHIES",
+      "SchemaGuid": "{C8B522DA-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "MDSCHEMA_LEVELS",
+      "SchemaGuid": "{C8B522DB-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1023"
+    },
+    {
+      "SchemaName": "MDSCHEMA_MEASURES",
+      "SchemaGuid": "{C8B522DC-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "MDSCHEMA_PROPERTIES",
+      "SchemaGuid": "{C8B522DD-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "8191"
+    },
+    {
+      "SchemaName": "MDSCHEMA_MEMBERS",
+      "SchemaGuid": "{C8B522DE-5CF3-11CE-ADE5-00AA0044773D}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "16383"
+    },
+    {
+      "SchemaName": "MDSCHEMA_FUNCTIONS",
+      "SchemaGuid": "{A07CCD07-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "MDSCHEMA_ACTIONS",
+      "SchemaGuid": "{A07CCD08-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "MDSCHEMA_SETS",
+      "SchemaGuid": "{A07CCD0B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "DISCOVER_INSTANCES",
+      "SchemaGuid": "{20518699-2474-4C15-9885-0E947EC7A7E3}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "MDSCHEMA_KPIS",
+      "SchemaGuid": "{2AE44109-ED3D-4842-B16F-B694D1CB0E3F}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "MDSCHEMA_MEASUREGROUPS",
+      "SchemaGuid": "{E1625EBF-FA96-42FD-BEA6-DB90ADAFD96B}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "MDSCHEMA_MEASUREGROUP_DIMENSIONS",
+      "SchemaGuid": "{A07CCD33-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "MDSCHEMA_INPUT_DATASOURCES",
+      "SchemaGuid": "{A07CCD32-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_SERVICES",
+      "SchemaGuid": "{3ADD8A95-D8B9-11D2-8D2A-00E029154FDE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_SERVICE_PARAMETERS",
+      "SchemaGuid": "{3ADD8A75-D8B9-11D2-8D2A-00E029154FDE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_FUNCTIONS",
+      "SchemaGuid": "{3ADD8A79-D8B9-11D2-8D2A-00E029154FDE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_MODEL_CONTENT",
+      "SchemaGuid": "{3ADD8A76-D8B9-11D2-8D2A-00E029154FDE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1023"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_MODEL_XML",
+      "SchemaGuid": "{4290B2D5-0E9C-4AA7-9369-98C95CFD9D13}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_MODEL_CONTENT_PMML",
+      "SchemaGuid": "{4290B2D5-0E9C-4AA7-9369-98C95CFD9D13}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_MODELS",
+      "SchemaGuid": "{3ADD8A77-D8B9-11D2-8D2A-00E029154FDE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_COLUMNS",
+      "SchemaGuid": "{3ADD8A78-D8B9-11D2-8D2A-00E029154FDE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_STRUCTURES",
+      "SchemaGuid": "{883269F3-0CAD-462F-B6F5-E88A72418C4B}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "7"
+    },
+    {
+      "SchemaName": "DMSCHEMA_MINING_STRUCTURE_COLUMNS",
+      "SchemaGuid": "{9952E836-BFBF-4D1F-8535-9B67DBD9DDFE}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DISCOVER_DATASOURCES",
+      "SchemaGuid": "{06C03D41-F66D-49F3-B1B8-987F7AF4CF18}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DISCOVER_PROPERTIES",
+      "SchemaGuid": "{4B40ADFB-8B09-4758-97BB-636E8AE97BCF}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_SCHEMA_ROWSETS",
+      "SchemaGuid": "{EEA0302B-7922-4992-8991-0E605D0E5593}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_ENUMERATORS",
+      "SchemaGuid": "{55A9E78B-ACCB-45B4-95A6-94C5065617A7}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_KEYWORDS",
+      "SchemaGuid": "{1426C443-4CDD-4A40-8F45-572FAB9BBAA1}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_LITERALS",
+      "SchemaGuid": "{C3EF5ECB-0A07-4665-A140-B075722DBDC2}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_XML_METADATA",
+      "SchemaGuid": "{3444B255-171E-4CB9-AD98-19E57888A75F}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "67108863"
+    },
+    {
+      "SchemaName": "DISCOVER_TRACES",
+      "SchemaGuid": "{A07CCD1A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_TRACE_DEFINITION_PROVIDERINFO",
+      "SchemaGuid": "{A07CCD1B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_XEVENT_PACKAGES",
+      "SchemaGuid": "{A07CCD1C-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_XEVENT_OBJECTS",
+      "SchemaGuid": "{A07CCD1D-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_XEVENT_OBJECT_COLUMNS",
+      "SchemaGuid": "{A07CCD1E-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_XEVENT_SESSION_TARGETS",
+      "SchemaGuid": "{A07CCD1F-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_XEVENT_SESSIONS",
+      "SchemaGuid": "{A07CCD20-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_TRACE_COLUMNS",
+      "SchemaGuid": "{A07CCD18-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_TRACE_EVENT_CATEGORIES",
+      "SchemaGuid": "{A07CCD19-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_MEMORYUSAGE",
+      "SchemaGuid": "{A07CCD21-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DISCOVER_MEMORYGRANT",
+      "SchemaGuid": "{A07CCD23-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_LOCKS",
+      "SchemaGuid": "{A07CCD24-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "DISCOVER_CONNECTIONS",
+      "SchemaGuid": "{A07CCD25-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "DISCOVER_SESSIONS",
+      "SchemaGuid": "{A07CCD26-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4095"
+    },
+    {
+      "SchemaName": "DISCOVER_JOBS",
+      "SchemaGuid": "{A07CCD27-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DISCOVER_TRANSACTIONS",
+      "SchemaGuid": "{A07CCD28-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_DB_CONNECTIONS",
+      "SchemaGuid": "{A07CCD2A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DISCOVER_MASTER_KEY",
+      "SchemaGuid": "{A07CCD29-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_PERFORMANCE_COUNTERS",
+      "SchemaGuid": "{A07CCD2E-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_LOCATIONS",
+      "SchemaGuid": "{A07CCD92-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_POWERBI_ROLES",
+      "SchemaGuid": "{A07CCD8B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "7"
+    },
+    {
+      "SchemaName": "DISCOVER_POWERBI_DATASOURCES",
+      "SchemaGuid": "{A07CCD8D-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_PARTITION_DIMENSION_STAT",
+      "SchemaGuid": "{A07CCD8E-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DISCOVER_PARTITION_STAT",
+      "SchemaGuid": "{A07CCD8F-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DISCOVER_DIMENSION_STAT",
+      "SchemaGuid": "{A07CCD90-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_M_EXPRESSIONS",
+      "SchemaGuid": "{A07CCD93-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "0"
+    },
+    {
+      "SchemaName": "DISCOVER_MODEL_SECURITY",
+      "SchemaGuid": "{A07CCD88-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_OBJECT_COUNTERS",
+      "SchemaGuid": "{A07CCD89-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "0"
+    },
+    {
+      "SchemaName": "DISCOVER_MEM_STATS",
+      "SchemaGuid": "{A07CCD8A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_DB_MEM_STATS",
+      "SchemaGuid": "{A07CCD8C-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_COMMANDS",
+      "SchemaGuid": "{A07CCD34-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_COMMAND_OBJECTS",
+      "SchemaGuid": "{A07CCD35-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DISCOVER_OBJECT_ACTIVITY",
+      "SchemaGuid": "{A07CCD36-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_OBJECT_MEMORY_USAGE",
+      "SchemaGuid": "{A07CCD37-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "3"
+    },
+    {
+      "SchemaName": "DISCOVER_STORAGE_TABLES",
+      "SchemaGuid": "{A07CCD43-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "7"
+    },
+    {
+      "SchemaName": "DISCOVER_STORAGE_TABLE_COLUMNS",
+      "SchemaGuid": "{A07CCD44-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "7"
+    },
+    {
+      "SchemaName": "DISCOVER_STORAGE_TABLE_COLUMN_SEGMENTS",
+      "SchemaGuid": "{A07CCD45-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "DISCOVER_CALC_DEPENDENCY",
+      "SchemaGuid": "{A07CCD46-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DISCOVER_CSDL_METADATA",
+      "SchemaGuid": "{87B86062-21C3-460F-B4F8-5BE98394F13B}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "DISCOVER_RESOURCE_POOLS",
+      "SchemaGuid": "{A07CCD47-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "DISCOVER_RING_BUFFERS",
+      "SchemaGuid": "{A07CCD48-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1"
+    },
+    {
+      "SchemaName": "TMSCHEMA_MODEL",
+      "SchemaGuid": "{A07CCD49-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4194303"
+    },
+    {
+      "SchemaName": "TMSCHEMA_DATA_SOURCES",
+      "SchemaGuid": "{A07CCD4A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "32767"
+    },
+    {
+      "SchemaName": "TMSCHEMA_TABLES",
+      "SchemaGuid": "{A07CCD4B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "16777215"
+    },
+    {
+      "SchemaName": "TMSCHEMA_COLUMNS",
+      "SchemaGuid": "{A07CCD4C-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "70368744177663"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ATTRIBUTE_HIERARCHIES",
+      "SchemaGuid": "{A07CCD4D-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1023"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PARTITIONS",
+      "SchemaGuid": "{A07CCD4E-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "134217727"
+    },
+    {
+      "SchemaName": "TMSCHEMA_RELATIONSHIPS",
+      "SchemaGuid": "{A07CCD4F-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4194303"
+    },
+    {
+      "SchemaName": "TMSCHEMA_MEASURES",
+      "SchemaGuid": "{A07CCD50-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4194303"
+    },
+    {
+      "SchemaName": "TMSCHEMA_HIERARCHIES",
+      "SchemaGuid": "{A07CCD51-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "262143"
+    },
+    {
+      "SchemaName": "TMSCHEMA_LEVELS",
+      "SchemaGuid": "{A07CCD52-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4095"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ANNOTATIONS",
+      "SchemaGuid": "{A07CCD53-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_KPIS",
+      "SchemaGuid": "{A07CCD5F-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "65535"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CULTURES",
+      "SchemaGuid": "{A07CCD63-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_OBJECT_TRANSLATIONS",
+      "SchemaGuid": "{A07CCD64-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_LINGUISTIC_METADATA",
+      "SchemaGuid": "{A07CCD65-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "TMSCHEMA_STORAGE_FOLDERS",
+      "SchemaGuid": "{A07CCD60-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "TMSCHEMA_STORAGE_FILES",
+      "SchemaGuid": "{A07CCD61-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "TMSCHEMA_TABLE_STORAGES",
+      "SchemaGuid": "{A07CCD55-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_COLUMN_STORAGES",
+      "SchemaGuid": "{A07CCD56-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "17179869183"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PARTITION_STORAGES",
+      "SchemaGuid": "{A07CCD57-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_SEGMENT_MAP_STORAGES",
+      "SchemaGuid": "{A07CCD58-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_DICTIONARY_STORAGES",
+      "SchemaGuid": "{A07CCD59-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "65535"
+    },
+    {
+      "SchemaName": "TMSCHEMA_COLUMN_PARTITION_STORAGES",
+      "SchemaGuid": "{A07CCD5A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1023"
+    },
+    {
+      "SchemaName": "TMSCHEMA_SEGMENT_STORAGES",
+      "SchemaGuid": "{A07CCD62-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_RELATIONSHIP_STORAGES",
+      "SchemaGuid": "{A07CCD5B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_RELATIONSHIP_INDEX_STORAGES",
+      "SchemaGuid": "{A07CCD5C-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4095"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ATTRIBUTE_HIERARCHY_STORAGES",
+      "SchemaGuid": "{A07CCD5D-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "16383"
+    },
+    {
+      "SchemaName": "TMSCHEMA_HIERARCHY_STORAGES",
+      "SchemaGuid": "{A07CCD5E-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PERSPECTIVES",
+      "SchemaGuid": "{A07CCD66-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PERSPECTIVE_TABLES",
+      "SchemaGuid": "{A07CCD67-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PERSPECTIVE_COLUMNS",
+      "SchemaGuid": "{A07CCD68-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PERSPECTIVE_HIERARCHIES",
+      "SchemaGuid": "{A07CCD69-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PERSPECTIVE_MEASURES",
+      "SchemaGuid": "{A07CCD6A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ROLES",
+      "SchemaGuid": "{A07CCD6B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ROLE_MEMBERSHIPS",
+      "SchemaGuid": "{A07CCD6C-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_TABLE_PERMISSIONS",
+      "SchemaGuid": "{A07CCD6D-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_VARIATIONS",
+      "SchemaGuid": "{A07CCD6E-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "1023"
+    },
+    {
+      "SchemaName": "TMSCHEMA_SETS",
+      "SchemaGuid": "{A07CCD6F-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "16383"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PERSPECTIVE_SETS",
+      "SchemaGuid": "{A07CCD70-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_EXTENDED_PROPERTIES",
+      "SchemaGuid": "{A07CCD71-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_EXPRESSIONS",
+      "SchemaGuid": "{A07CCD72-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "32767"
+    },
+    {
+      "SchemaName": "TMSCHEMA_COLUMN_PERMISSIONS",
+      "SchemaGuid": "{A07CCD73-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_DETAIL_ROWS_DEFINITIONS",
+      "SchemaGuid": "{A07CCD54-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_RELATED_COLUMN_DETAILS",
+      "SchemaGuid": "{A07CCD74-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "TMSCHEMA_GROUP_BY_COLUMNS",
+      "SchemaGuid": "{A07CCD75-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CALCULATION_GROUPS",
+      "SchemaGuid": "{A07CCD76-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CALCULATION_ITEMS",
+      "SchemaGuid": "{A07CCD77-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4095"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ALTERNATE_OF_DEFINITIONS",
+      "SchemaGuid": "{A07CCD78-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_REFRESH_POLICIES",
+      "SchemaGuid": "{A07CCD79-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "4095"
+    },
+    {
+      "SchemaName": "TMSCHEMA_FORMAT_STRING_DEFINITIONS",
+      "SchemaGuid": "{A07CCD7A-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_QUERY_GROUPS",
+      "SchemaGuid": "{A07CCD7B-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "15"
+    },
+    {
+      "SchemaName": "TMSCHEMA_ANALYTICS_AIMETADATA",
+      "SchemaGuid": "{A07CCD7C-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "7"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CHANGED_PROPERTIES",
+      "SchemaGuid": "{5B5F186B-E834-4E61-AF92-EB1E6BF3D21E}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "31"
+    },
+    {
+      "SchemaName": "TMSCHEMA_EXCLUDED_ARTIFACTS",
+      "SchemaGuid": "{E0B79227-1F53-41B4-BAC8-5315E58F12F2}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "TMSCHEMA_GENERAL_SEGMENT_MAP_SEGMENT_METADATA_STORAGES",
+      "SchemaGuid": "{A07CCD7F-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    },
+    {
+      "SchemaName": "TMSCHEMA_DELTA_TABLE_METADATA_STORAGES",
+      "SchemaGuid": "{A07CCD80-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "65535"
+    },
+    {
+      "SchemaName": "TMSCHEMA_PARQUET_FILE_STORAGES",
+      "SchemaGuid": "{A07CCD81-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "131071"
+    },
+    {
+      "SchemaName": "TMSCHEMA_DATA_COVERAGE_DEFINITIONS",
+      "SchemaGuid": "{A07CCD82-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CALCULATION_EXPRESSIONS",
+      "SchemaGuid": "{A07CCD83-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "2047"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CALENDARS",
+      "SchemaGuid": "{A07CCD84-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CALENDAR_COLUMN_GROUPS",
+      "SchemaGuid": "{A07CCD85-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "127"
+    },
+    {
+      "SchemaName": "TMSCHEMA_CALENDAR_COLUMN_REFERENCES",
+      "SchemaGuid": "{A07CCD86-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "511"
+    },
+    {
+      "SchemaName": "TMSCHEMA_FUNCTIONS",
+      "SchemaGuid": "{A07CCD7D-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "8191"
+    },
+    {
+      "SchemaName": "TMSCHEMA_BINDING_INFO_COLLECTION",
+      "SchemaGuid": "{A07CCD87-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "63"
+    },
+    {
+      "SchemaName": "TMSCHEMA_DELTA_TABLE_COLUMN_STORAGES",
+      "SchemaGuid": "{A07CCD97-8148-11D0-87BB-00C04FC33942}",
+      "Restrictions": "<COMObject <unknown>>",
+      "Description": null,
+      "RestrictionsMask": "255"
+    }
+  ]
+}

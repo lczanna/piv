@@ -1,0 +1,4 @@
+LIBRARY PivShellExt
+EXPORTS
+DllGetClassObject
+DllCanUnloadNow
